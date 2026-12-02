@@ -68,4 +68,3 @@ Sắp xếp bản sao nhanh hơn trên lần đo và bộ dữ liệu này. Th�
 - Cách CPython cài đặt bảng băm. [Python Design FAQ](https://docs.python.org/3.12/faq/design.html#how-are-dictionaries-implemented-in-cpython)
 - Bộ đếm và thứ tự các khóa. [Python collections.Counter](https://docs.python.org/3.12/library/collections.html#collections.Counter)
 
-*Ghi chú nguồn: Bản phân tích có sử dụng AI. Phần chính áp dụng AI-0, phần nghiên cứu áp dụng AI-1.*
